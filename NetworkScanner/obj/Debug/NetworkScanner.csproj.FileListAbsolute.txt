@@ -1,0 +1,11 @@
+E:\My Works\programming\C#\my_programms\NetworkScanner\bin\Debug\NetworkScanner.exe.config
+E:\My Works\programming\C#\my_programms\NetworkScanner\bin\Debug\NetworkScanner.exe
+E:\My Works\programming\C#\my_programms\NetworkScanner\bin\Debug\NetworkScanner.pdb
+E:\My Works\programming\C#\my_programms\NetworkScanner\obj\Debug\NetworkScanner.csproj.AssemblyReference.cache
+E:\My Works\programming\C#\my_programms\NetworkScanner\obj\Debug\NetworkScanner.csproj.SuggestedBindingRedirects.cache
+E:\My Works\programming\C#\my_programms\NetworkScanner\obj\Debug\NetworkScanner.Form1.resources
+E:\My Works\programming\C#\my_programms\NetworkScanner\obj\Debug\NetworkScanner.Properties.Resources.resources
+E:\My Works\programming\C#\my_programms\NetworkScanner\obj\Debug\NetworkScanner.csproj.GenerateResource.cache
+E:\My Works\programming\C#\my_programms\NetworkScanner\obj\Debug\NetworkScanner.csproj.CoreCompileInputs.cache
+E:\My Works\programming\C#\my_programms\NetworkScanner\obj\Debug\NetworkScanner.exe
+E:\My Works\programming\C#\my_programms\NetworkScanner\obj\Debug\NetworkScanner.pdb
